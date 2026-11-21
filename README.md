@@ -16,6 +16,8 @@
 
 DeadCenter draws a crosshair in the exact middle of your screen, on top of any game. Pick one of 14 shapes and set its size, gap, thickness, color, opacity and outline, or draw your own pixel by pixel with mirror, fill and undo. Put a dot, any emoji or your own picture in the middle. Save the looks you like and switch between them with one click. Ctrl+Shift+X shows or hides it in game, and it can stay out of OBS, Discord, screenshots and clips while you still see it. It's a see-through window on top of the screen: it never touches the game (no injection, no hooks, no memory reads), and it never goes online.
 
+[![Watch on YouTube](https://img.youtube.com/vi/QKZxtvV3X6U/hqdefault.jpg)](https://www.youtube.com/watch?v=QKZxtvV3X6U)
+
 ## Features
 
 Pick a shape or draw your own, put an emoji or picture in the middle, and switch looks with one click.
