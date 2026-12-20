@@ -92,7 +92,7 @@ Rust · egui · Win32 layered windows · Direct2D
 
 ## License
 
-Free for personal use. Business or commercial use requires a paid license (see [tapatch.com/terms](https://tapatch.com/terms/)). Full terms: [tapatch.com/terms/software](https://tapatch.com/terms/software/). Summary: [LICENSE](LICENSE).
+Free for personal use. Business or commercial use needs a separate commercial license, which can't be bought online yet: email support@tapatch.com. Full terms: [tapatch.com/terms/software](https://tapatch.com/terms/software/). Summary: [LICENSE](LICENSE).
 
 This repository holds the official installers and release notes.
 
